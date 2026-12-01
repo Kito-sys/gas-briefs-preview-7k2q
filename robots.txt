@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kito-sys.github.io/gas-briefs-preview-7k2q/sitemap.xml
